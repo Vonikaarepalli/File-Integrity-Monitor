@@ -1,0 +1,10 @@
+# Modern Tkinter-based GUI
+customtkinter>=5.2.0
+
+# Loads EMAIL_* settings from a local .env file so passwords are not hardcoded.
+# The app also works with normal environment variables if you skip .env.
+python-dotenv>=1.0.0
+
+
+# Optional future enhancement: real-time filesystem event monitoring
+watchdog>=4.0.0
